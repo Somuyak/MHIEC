@@ -1,2 +1,3 @@
-# MHIEC
-My history in education code
+Commit 1 — 2028-01-13T20:00:50
+Palette: #763094, #0009f7, #38d2fc, #639339, #544baa
+
